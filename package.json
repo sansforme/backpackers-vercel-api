@@ -1,15 +1,12 @@
 {
   "name": "backpackers-vercel-api",
   "version": "1.0.0",
-  "description": "",
+  "description": "Backpackers.com.au Sanity Portable Text HTML API",
+  "type": "module",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "vercel dev"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
   "dependencies": {
     "@portabletext/to-html": "^5.0.2",
     "axios": "^1.13.6"
